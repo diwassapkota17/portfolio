@@ -1,0 +1,606 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Diwas Sapkota | Lead Research Analyst</title>
+<meta name="description" content="Lead Research Analyst with 5+ years in marketing research and competitive intelligence. Campaign analytics, experimentation, landing pages and AI automation.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Diwas Sapkota | Lead Research Analyst">
+<meta property="og:description" content="Lead Research Analyst with 5+ years in marketing research and competitive intelligence. Campaign analytics, experimentation, landing pages and AI automation.">
+<meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap">
+<style>
+/* Layout: colorful single page; gradient hero with animated stat tiles, tabbed role explorer, color-coded case cards with tabs and animated charts, step-through method. */
+:root {
+  --bg: #f4f5fb; --surface: #ffffff; --ink: #131a36; --muted: #525a78; --line: #dfe3f0;
+  --blue: #2848e0; --orange: #c24a08; --teal: #00796a; --pink: #c21d68; --purple: #6a2fe0; --green: #1d7a38;
+  --on: #ffffff;
+  --shadow: 0 1px 2px rgba(19,26,54,.06), 0 10px 28px rgba(19,26,54,.08);
+  --f-display: "Space Grotesk", system-ui, sans-serif;
+  --f-body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0c1022; --surface: #161b33; --ink: #eef0fb; --muted: #a6adcb; --line: #2a3153;
+    --blue: #8aa0ff; --orange: #ff9a5c; --teal: #41d6bf; --pink: #ff7aae; --purple: #b095ff; --green: #62d885;
+    --on: #0c1022; --shadow: 0 1px 2px rgba(0,0,0,.4), 0 10px 28px rgba(0,0,0,.35);
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #0c1022; --surface: #161b33; --ink: #eef0fb; --muted: #a6adcb; --line: #2a3153;
+  --blue: #8aa0ff; --orange: #ff9a5c; --teal: #41d6bf; --pink: #ff7aae; --purple: #b095ff; --green: #62d885;
+  --on: #0c1022; --shadow: 0 1px 2px rgba(0,0,0,.4), 0 10px 28px rgba(0,0,0,.35);
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body { background: var(--bg); color: var(--ink); font: 16px/1.6 var(--f-body); }
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); background: var(--bg); z-index: 10; }
+a { color: var(--blue); }
+h1, h2, h3 { font-family: var(--f-display); font-weight: 600; text-wrap: balance; margin: 0; letter-spacing: -0.02em; }
+.wrap { max-width: 1120px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+.label { font: 600 12px/1 var(--f-body); letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
+button { font-family: inherit; }
+:focus-visible { outline: 3px solid var(--blue); outline-offset: 2px; }
+
+/* header */
+header { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 20; background: color-mix(in srgb, var(--bg) 88%, transparent); backdrop-filter: blur(10px); border-bottom: 1px solid var(--line); }
+header .wrap { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 20px; padding-block: 12px; }
+.brand { font: 700 19px/1 var(--f-display); text-decoration: none; color: var(--ink); display: flex; align-items: center; gap: 10px; }
+.brand i { width: 14px; height: 14px; border-radius: 4px; background: conic-gradient(var(--blue), var(--pink), var(--orange), var(--teal), var(--blue)); display: inline-block; }
+nav { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 18px; }
+nav a { font-size: 14px; font-weight: 500; text-decoration: none; color: var(--ink); }
+nav a:hover { color: var(--blue); }
+.btn { font: 600 14px/1 var(--f-body); padding: 11px 16px; border: 0; border-radius: 99px; background: linear-gradient(120deg, var(--blue), var(--purple)); color: var(--on); cursor: pointer; text-decoration: none; display: inline-block; }
+nav a.btn { color: var(--on); }
+nav a.btn:hover { color: var(--on); filter: brightness(1.08); }
+
+/* hero */
+.hero { position: relative; overflow: hidden; padding-block: 72px 56px; background:
+  radial-gradient(60% 80% at 12% 0%, color-mix(in srgb, var(--blue) 22%, transparent), transparent 70%),
+  radial-gradient(50% 70% at 92% 10%, color-mix(in srgb, var(--pink) 20%, transparent), transparent 70%),
+  radial-gradient(50% 70% at 70% 100%, color-mix(in srgb, var(--teal) 18%, transparent), transparent 70%); }
+.hero h1 { font-size: clamp(34px, 5.6vw, 64px); line-height: 1.04; max-width: 20ch; margin-block: 18px 22px; }
+.hero h1 em { font-style: normal; background: linear-gradient(100deg, var(--blue), var(--pink) 60%, var(--orange)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.lede { font-size: 19px; color: var(--muted); max-width: 66ch; margin: 0 0 26px; }
+.tags { display: flex; flex-wrap: wrap; gap: 8px; margin: 0; padding: 0; list-style: none; }
+.tags li { font: 500 13px/1 var(--f-body); padding: 8px 12px; border-radius: 99px; background: color-mix(in srgb, var(--tc) 13%, var(--surface)); color: var(--tc); border: 1px solid color-mix(in srgb, var(--tc) 30%, transparent); }
+.tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr)); gap: 16px; margin-top: 44px; }
+.tile { background: var(--surface); border-radius: 18px; padding: 18px; box-shadow: var(--shadow); border-top: 5px solid var(--c); display: grid; grid-template-columns: 1fr auto; gap: 4px 10px; align-items: center; transition: transform .2s; }
+.tile:hover { transform: translateY(-4px); }
+.tile .num { font: 700 44px/1 var(--f-display); color: var(--c); }
+.tile .mini { grid-row: 1 / span 2; grid-column: 2; width: 56px; height: 56px; }
+.tile span { grid-column: 1 / -1; font-size: 13.5px; color: var(--muted); line-height: 1.4; }
+
+/* sections */
+section { padding-block: 64px; }
+.sec-head { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 14px 20px; margin-bottom: 28px; }
+.sec-head h2 { font-size: clamp(28px, 4vw, 42px); }
+.sec-head h2::after { content: ""; display: block; width: 64px; height: 6px; border-radius: 6px; margin-top: 12px; background: linear-gradient(90deg, var(--blue), var(--pink), var(--orange)); }
+
+/* role explorer */
+.hub { display: grid; grid-template-columns: minmax(0, 340px) minmax(0, 1fr); gap: 20px; }
+.hub-nav { display: grid; gap: 8px; align-content: start; }
+.hub-nav button { display: flex; align-items: center; gap: 12px; text-align: left; padding: 12px 14px; border-radius: 14px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); font-size: 15px; font-weight: 500; cursor: pointer; transition: transform .15s, background .15s; }
+.hub-nav button svg { width: 24px; height: 24px; flex: none; color: var(--c); }
+.hub-nav button:hover { transform: translateX(4px); }
+.hub-nav button[aria-selected="true"] { background: var(--c); border-color: var(--c); color: var(--on); }
+.hub-nav button[aria-selected="true"] svg { color: var(--on); }
+.hub-panel { background: var(--surface); border-radius: 22px; padding: 28px; box-shadow: var(--shadow); border-top: 6px solid var(--c); min-width: 0; }
+.hub-panel .ico { width: 64px; height: 64px; border-radius: 18px; display: grid; place-items: center; background: color-mix(in srgb, var(--c) 14%, var(--surface)); color: var(--c); margin-bottom: 16px; }
+.hub-panel .ico svg { width: 34px; height: 34px; }
+.hub-panel h3 { font-size: 26px; margin-bottom: 10px; }
+.hub-panel p { color: var(--muted); margin: 0 0 18px; font-size: 17px; }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 0; padding: 0; list-style: none; }
+.chips li { font: 500 13px/1 var(--f-body); padding: 7px 11px; border-radius: 99px; background: color-mix(in srgb, var(--c) 13%, var(--surface)); color: var(--c); }
+@media (max-width: 760px) { .hub { grid-template-columns: minmax(0, 1fr); } .hub-nav { grid-template-columns: 1fr 1fr; } .hub-nav button { font-size: 13.5px; padding: 10px; } .hub-nav button:hover { transform: none; } }
+@media (max-width: 440px) { .hub-nav { grid-template-columns: 1fr; } }
+
+/* cases */
+.filters { display: flex; flex-wrap: wrap; gap: 8px; }
+.chip { font: 600 13px/1 var(--f-body); padding: 10px 14px; border-radius: 99px; border: 1.5px solid color-mix(in srgb, var(--pc) 45%, transparent); background: transparent; color: var(--pc); cursor: pointer; transition: transform .15s; }
+.chip:hover { transform: translateY(-2px); }
+.chip[aria-pressed="true"] { background: var(--pc); border-color: var(--pc); color: var(--on); }
+.note { font-size: 13.5px; color: var(--muted); margin: 0 0 22px; max-width: 80ch; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 480px), 1fr)); gap: 24px; }
+.case { min-width: 0; background: var(--surface); border-radius: 22px; box-shadow: var(--shadow); border-top: 6px solid var(--c); padding: 22px; display: flex; flex-direction: column; gap: 14px; }
+.case.wide { grid-column: 1 / -1; }
+[hidden] { display: none !important; }
+@media (min-width: 900px) {
+  .case.split { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 14px 28px; align-content: start; }
+  .case.split > .pills, .case.split > h3, .case.split > .kpi { grid-column: 1; }
+  .case.split > figure { grid-column: 2; grid-row: 1 / span 4; align-self: stretch; }
+  .case.split > .story { grid-column: 1 / -1; }
+}
+.pills { display: flex; flex-wrap: wrap; gap: 6px; }
+.pill { font: 600 11.5px/1 var(--f-body); letter-spacing: .06em; text-transform: uppercase; padding: 6px 10px; border-radius: 99px; background: color-mix(in srgb, var(--pc) 14%, var(--surface)); color: var(--pc); }
+.p-acq { --pc: var(--blue); } .p-exp { --pc: var(--orange); } .p-mea { --pc: var(--teal); } .p-des { --pc: var(--pink); } .p-int { --pc: var(--purple); } .p-aut { --pc: var(--green); }
+.case h3 { font-size: 26px; line-height: 1.12; }
+.kpi { display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap; }
+.kpi b { font: 700 52px/1 var(--f-display); color: var(--c); }
+.kpi span { font-size: 14px; color: var(--muted); max-width: 30ch; line-height: 1.35; }
+.figs { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 14px; }
+figure { margin: 0; min-width: 0; background: color-mix(in srgb, var(--c) 7%, var(--surface)); border-radius: 16px; padding: 12px 12px 8px; }
+figure svg { width: 100%; height: auto; display: block; }
+figcaption { font-size: 12px; line-height: 1.4; color: var(--muted); padding-top: 6px; }
+svg text { font-family: var(--f-body); font-size: 11px; fill: var(--muted); }
+svg text.strong { fill: var(--ink); font-weight: 600; }
+svg .a { fill: var(--c); } svg .b { fill: color-mix(in srgb, var(--c) 32%, var(--surface)); }
+svg .g { stroke: var(--line); stroke-width: 1; }
+svg .la { stroke: var(--c); fill: none; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+svg .lb { stroke: var(--muted); fill: none; stroke-width: 2; stroke-dasharray: 5 4; opacity: .7; }
+svg .panel { fill: var(--surface); stroke: var(--line); stroke-width: 1; }
+.tabbar { display: flex; flex-wrap: wrap; gap: 6px; padding: 5px; background: color-mix(in srgb, var(--c) 9%, var(--surface)); border-radius: 14px; }
+.tabbar button { flex: 1 1 auto; border: 0; background: transparent; color: var(--muted); font: 600 13.5px/1 var(--f-body); padding: 10px 12px; border-radius: 10px; cursor: pointer; }
+.tabbar button[aria-selected="true"] { background: var(--c); color: var(--on); }
+.beat p { margin: 0; font-size: 15.5px; }
+.beat-wrap { min-height: 6.5em; }
+.seg { display: inline-flex; gap: 4px; padding: 4px; border-radius: 99px; background: color-mix(in srgb, var(--c) 12%, var(--surface)); margin-bottom: 8px; }
+.seg button { border: 0; background: transparent; color: var(--muted); font: 600 13px/1 var(--f-body); padding: 8px 14px; border-radius: 99px; cursor: pointer; }
+.seg button[aria-selected="true"] { background: var(--c); color: var(--on); }
+
+/* tools */
+.tools { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 18px; }
+.tool { background: var(--surface); border-radius: 20px; padding: 22px; box-shadow: var(--shadow); border-left: 6px solid var(--c); transition: transform .2s; min-width: 0; }
+.tool:hover { transform: translateY(-4px) rotate(-.4deg); }
+.tool .label { color: var(--c); }
+.tool h3 { font-size: 21px; margin-block: 8px 8px; }
+.tool p { margin: 0; font-size: 15px; color: var(--muted); }
+
+/* method */
+.method { background: color-mix(in srgb, var(--purple) 8%, var(--bg)); }
+.steps { list-style: none; margin: 0 0 20px; padding: 0; display: flex; flex-wrap: wrap; gap: 10px; }
+.steps li { flex: 1 1 130px; min-width: 0; }
+.steps button { width: 100%; display: flex; flex-direction: column; align-items: flex-start; gap: 8px; padding: 12px; border-radius: 16px; border: 1.5px solid var(--line); background: var(--surface); color: var(--ink); cursor: pointer; text-align: left; font-size: 13.5px; font-weight: 600; line-height: 1.25; transition: transform .15s; }
+.steps button:hover { transform: translateY(-3px); }
+.steps .n { width: 30px; height: 30px; border-radius: 50%; display: grid; place-items: center; background: color-mix(in srgb, var(--c) 16%, var(--surface)); color: var(--c); font: 700 14px/1 var(--f-display); }
+.steps button[aria-selected="true"] { background: var(--c); border-color: var(--c); color: var(--on); }
+.steps button[aria-selected="true"] .n { background: var(--on); color: var(--c); }
+.step-panel { background: var(--surface); border-radius: 22px; padding: 26px; box-shadow: var(--shadow); border-left: 8px solid var(--c); }
+.step-panel h3 { font-size: 26px; margin-bottom: 10px; }
+.step-panel p { margin: 0 0 10px; font-size: 17px; color: var(--muted); max-width: 70ch; }
+.step-panel .proof { font-size: 14px; font-weight: 600; color: var(--c); margin: 0; }
+.creds { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 14px; margin-top: 28px; }
+.cred { background: var(--surface); border-radius: 16px; padding: 16px 18px; border: 1px solid var(--line); font-size: 15px; }
+.cred b { display: block; font-family: var(--f-display); font-size: 17px; margin-bottom: 2px; }
+.cred span { color: var(--muted); }
+
+footer { padding-block: 40px 56px; font-size: 14px; color: var(--muted); }
+footer .wrap { display: flex; flex-wrap: wrap; gap: 12px 28px; justify-content: space-between; }
+footer p { margin: 0; max-width: 70ch; }
+#toast { position: fixed; left: 50%; bottom: calc(20px + env(safe-area-inset-bottom, 0px)); transform: translateX(-50%); max-width: calc(100% - 32px); background: var(--ink); color: var(--bg); padding: 12px 16px; border-radius: 12px; font-size: 14px; z-index: 30; }
+
+/* motion (only when the viewer allows it; otherwise everything is simply visible) */
+@media (prefers-reduced-motion: no-preference) {
+  html { scroll-behavior: smooth; }
+  .js .reveal { opacity: 0; transform: translateY(22px); transition: opacity .6s ease, transform .6s ease; }
+  .js .reveal.in { opacity: 1; transform: none; }
+  .js .bar { transform-box: fill-box; transform-origin: bottom; transform: scaleY(0); transition: transform .9s cubic-bezier(.2,.8,.2,1) var(--d, 0s); }
+  .js .hbar { transform-box: fill-box; transform-origin: left; transform: scaleX(0); transition: transform .8s cubic-bezier(.2,.8,.2,1) var(--d, 0s); }
+  .js .fadein { opacity: 0; transition: opacity .6s ease .7s; }
+  .js .draw { stroke-dasharray: 100; stroke-dashoffset: 100; transition: stroke-dashoffset 1.4s ease .2s; }
+  .js .ring { stroke-dashoffset: 94.25; transition: stroke-dashoffset 1.4s ease .2s; }
+  .js .in .bar, .js .in .hbar { transform: none; }
+  .js .in .fadein { opacity: 1; }
+  .js .in .draw { stroke-dashoffset: 0; }
+  .js .tile.reveal.in:hover { transform: translateY(-4px); }
+  .js .tool.reveal.in:hover { transform: translateY(-4px) rotate(-.4deg); }
+  .js .in .ring { stroke-dashoffset: var(--off); }
+}
+body { margin: 0; }
+</style>
+</head>
+<body>
+
+
+<header>
+  <div class="wrap">
+    <a class="brand" href="#top"><i aria-hidden="true"></i>Diwas Sapkota</a>
+    <nav aria-label="Primary">
+      <a href="#focus">What I do</a>
+      <a href="#work">Case studies</a>
+      <a href="#tools">Tools</a>
+      <a href="#method">Methodology</a>
+      <a href="https://linkedin.com/in/diwas-sapkota" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn" href="Diwas_Sapkota_Resume.pdf" target="_blank" rel="noopener">Download Resume</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <div class="hero">
+    <div class="wrap">
+      <span class="label">Lead Research Analyst · Marketing Research &amp; Competitive Intelligence</span>
+      <h1>Research that guides <em>product positioning, campaigns</em> and business planning.</h1>
+      <p class="lede">Lead Research Analyst with 5+ years of marketing research and analysis in the pharmaceutical and biotech modeling and simulation software market. I deliver competitive intelligence, market trend research and marketing performance analysis for Marketing, Sales and Business Development, and I use generative AI and Python automation to cut manual analysis work by up to 93%.</p>
+      <ul class="tags" aria-label="Research toolkit">
+        <li style="--tc:var(--purple)">Competitive intelligence</li><li style="--tc:var(--purple)">Market research</li><li style="--tc:var(--teal)">SQL (MySQL)</li><li style="--tc:var(--green)">Python</li><li style="--tc:var(--orange)">A/B testing</li><li style="--tc:var(--teal)">Matomo</li><li style="--tc:var(--teal)">GA4 &amp; GTM</li><li style="--tc:var(--blue)">Google Ads</li><li style="--tc:var(--pink)">WordPress</li><li style="--tc:var(--teal)">Tableau</li><li style="--tc:var(--teal)">Looker Studio</li><li style="--tc:var(--blue)">Marketo</li><li style="--tc:var(--blue)">Dynamics 365</li><li style="--tc:var(--green)">Generative AI</li>
+      </ul>
+      <div class="tiles">
+        <div class="tile reveal" style="--c:var(--blue)">
+          <b class="num" data-to="2" data-pre="~" data-suf="×">~2×</b>
+          <svg class="mini" viewBox="0 0 40 40" aria-hidden="true"><line x1="2" y1="38" x2="38" y2="38" stroke="var(--line)"/><rect x="5" y="22" width="12" height="16" rx="2" fill="color-mix(in srgb, var(--c) 30%, var(--surface))"/><rect x="23" y="6" width="12" height="32" rx="2" fill="var(--c)"/></svg>
+          <span>demo requests from behavior-based remarketing</span>
+        </div>
+        <div class="tile reveal" style="--c:var(--orange)">
+          <b class="num" data-to="53" data-pre="+" data-suf="%">+53%</b>
+          <svg class="mini" viewBox="0 0 40 40" aria-hidden="true"><line x1="2" y1="38" x2="38" y2="38" stroke="var(--line)"/><rect x="5" y="20" width="12" height="18" rx="2" fill="color-mix(in srgb, var(--c) 30%, var(--surface))"/><rect x="23" y="10" width="12" height="28" rx="2" fill="var(--c)"/></svg>
+          <span>Google Ads CTR at steady cost per conversion</span>
+        </div>
+        <div class="tile reveal" style="--c:var(--pink)">
+          <b class="num" data-to="160" data-pre="+" data-suf="%">+160%</b>
+          <svg class="mini" viewBox="0 0 40 40" aria-hidden="true"><line x1="2" y1="38" x2="38" y2="38" stroke="var(--line)"/><rect x="5" y="25" width="12" height="13" rx="2" fill="color-mix(in srgb, var(--c) 30%, var(--surface))"/><rect x="23" y="4" width="12" height="34" rx="2" fill="var(--c)"/></svg>
+          <span>pageviews on a redesigned software page</span>
+        </div>
+        <div class="tile reveal" style="--c:var(--green); --off:6.6">
+          <b class="num" data-to="93" data-pre="" data-suf="%">93%</b>
+          <svg class="mini" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="15" fill="none" stroke="var(--line)" stroke-width="5"/><circle class="ring" cx="20" cy="20" r="15" fill="none" stroke="var(--c)" stroke-width="5" stroke-linecap="round" stroke-dasharray="94.25" stroke-dashoffset="6.6" transform="rotate(-90 20 20)"/></svg>
+          <span>best-case cut in manual analysis through AI and Python automation</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <section id="focus">
+    <div class="wrap">
+      <div class="sec-head"><h2>What I do</h2><span class="label">Pick an area to explore</span></div>
+      <div class="hub">
+        <div class="hub-nav" role="tablist" aria-label="Areas of work" data-tabs>
+          <button role="tab" id="ht1" aria-controls="hp1" aria-selected="true" style="--c:var(--purple)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="10" cy="10" r="6"/><path d="M15 15l6 6"/></svg>Competitive intelligence and market research</button>
+          <button role="tab" id="ht2" aria-controls="hp2" aria-selected="false" tabindex="-1" style="--c:var(--blue)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.2"/></svg>Campaign performance and optimization</button>
+          <button role="tab" id="ht3" aria-controls="hp3" aria-selected="false" tabindex="-1" style="--c:var(--teal)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="5" cy="18" r="2"/><circle cx="19" cy="6" r="2"/><path d="M7 17c5-2 3-8 8-10"/></svg>Customer behavior and remarketing</button>
+          <button role="tab" id="ht4" aria-controls="hp4" aria-selected="false" tabindex="-1" style="--c:var(--pink)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M9 10v10"/></svg>Landing-page performance</button>
+          <button role="tab" id="ht5" aria-controls="hp5" aria-selected="false" tabindex="-1" style="--c:var(--orange)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><ellipse cx="12" cy="6" rx="8" ry="3"/><path d="M4 6v12c0 1.7 3.6 3 8 3s8-1.3 8-3V6M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg>CRM data quality and targeting</button>
+          <button role="tab" id="ht6" aria-controls="hp6" aria-selected="false" tabindex="-1" style="--c:var(--green)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.2 5.8L20 11l-5.8 2.2L12 19l-2.2-5.8L4 11l5.8-2.2z"/></svg>AI and automation</button>
+        </div>
+        <div class="hub-panels">
+          <div class="hub-panel" role="tabpanel" id="hp1" aria-labelledby="ht1" style="--c:var(--purple)"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="10" cy="10" r="6"/><path d="M15 15l6 6"/></svg></div><h3>Competitive intelligence and market research</h3><p>Benchmarks products against the market, tracks competitor news, events, webinars and messaging, and turns it into reports that Business Development and product teams use for positioning and strategy.</p><ul class="chips"><li>SWOT benchmarking</li><li>Competitor monitoring</li><li>Market trend research</li></ul></div>
+          <div class="hub-panel" role="tabpanel" id="hp2" aria-labelledby="ht2" style="--c:var(--blue)" hidden><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.2"/></svg></div><h3>Campaign performance and optimization</h3><p>Plans and optimizes Google Ads and social campaigns across keywords, audiences, headlines and budgets, backed by A/B tests and conversion tracking.</p><ul class="chips"><li>Google Ads</li><li>A/B testing</li><li>Conversion tracking</li></ul></div>
+          <div class="hub-panel" role="tabpanel" id="hp3" aria-labelledby="ht3" style="--c:var(--teal)" hidden><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="5" cy="18" r="2"/><circle cx="19" cy="6" r="2"/><path d="M7 17c5-2 3-8 8-10"/></svg></div><h3>Customer behavior and remarketing</h3><p>Maps how visitors move from first touch to conversion, then builds remarketing audiences from page-visit behavior.</p><ul class="chips"><li>Matomo</li><li>GA4 &amp; GTM</li><li>Remarketing audiences</li></ul></div>
+          <div class="hub-panel" role="tabpanel" id="hp4" aria-labelledby="ht4" style="--c:var(--pink)" hidden><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M9 10v10"/></svg></div><h3>Landing-page performance</h3><p>Reports on page performance in clear dashboards, and redesigns underperforming pages based on what the data shows.</p><ul class="chips"><li>WordPress</li><li>Looker Studio</li><li>Tableau</li></ul></div>
+          <div class="hub-panel" role="tabpanel" id="hp5" aria-labelledby="ht5" style="--c:var(--orange)" hidden><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><ellipse cx="12" cy="6" rx="8" ry="3"/><path d="M4 6v12c0 1.7 3.6 3 8 3s8-1.3 8-3V6M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg></div><h3>CRM data quality and targeting</h3><p>Works in Marketo and Microsoft Dynamics 365 to keep client data accurate, supports account segmentation and targeting, and classifies leads in SQL for quality reporting.</p><ul class="chips"><li>Marketo</li><li>Dynamics 365</li><li>SQL (MySQL)</li></ul></div>
+          <div class="hub-panel" role="tabpanel" id="hp6" aria-labelledby="ht6" style="--c:var(--green)" hidden><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.2 5.8L20 11l-5.8 2.2L12 19l-2.2-5.8L4 11l5.8-2.2z"/></svg></div><h3>AI and automation</h3><p>Applies generative AI and Python automation to research and reporting, from survey summarization to tracking-link generation and lead consolidation.</p><ul class="chips"><li>Python</li><li>Generative AI</li><li>LLM-based tools</li></ul></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="work" style="background: color-mix(in srgb, var(--blue) 5%, var(--bg));">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>Case studies</h2>
+        <div class="filters" role="group" aria-label="Filter case studies">
+          <button class="chip" data-f="all" aria-pressed="true" style="--pc:var(--ink)">All</button>
+          <button class="chip" data-f="acquisition" aria-pressed="false" style="--pc:var(--blue)">Acquisition</button>
+          <button class="chip" data-f="experimentation" aria-pressed="false" style="--pc:var(--orange)">Experimentation</button>
+          <button class="chip" data-f="measurement" aria-pressed="false" style="--pc:var(--teal)">Measurement</button>
+          <button class="chip" data-f="design" aria-pressed="false" style="--pc:var(--pink)">Page design</button>
+          <button class="chip" data-f="intelligence" aria-pressed="false" style="--pc:var(--purple)">Competitive intelligence</button>
+          <button class="chip" data-f="automation" aria-pressed="false" style="--pc:var(--green)">Automation</button>
+        </div>
+      </div>
+      <p class="note">Employer and product names are withheld, and results are shown as relative change. Charts are illustrative. Use the tabs on each card to move through the story.</p>
+
+      <div class="grid">
+        <article class="case reveal" data-cat="acquisition measurement" style="--c:var(--blue)">
+          <div class="pills"><span class="pill p-acq">Acquisition</span><span class="pill p-mea">Measurement</span></div>
+          <h3>Campaign Performance and Remarketing</h3>
+          <div class="kpi"><b data-to="2" data-pre="~" data-suf="×">~2×</b><span>demo requests after tracking links and behavior-based remarketing</span></div>
+          <figure>
+            <svg viewBox="0 0 400 190" role="img" aria-label="Illustrative line chart: demo requests rising to about double the baseline after tracking and remarketing">
+              <line class="g" x1="40" y1="30" x2="390" y2="30"/><line class="g" x1="40" y1="90" x2="390" y2="90"/><line class="g" x1="40" y1="150" x2="390" y2="150"/>
+              <text x="4" y="154">1×</text><text x="4" y="94">1.5×</text><text x="4" y="34">2×</text>
+              <polygon class="fadein" points="40,150 120,146 200,128 280,84 390,38 390,150" fill="var(--c)" fill-opacity=".14"/>
+              <polyline class="lb" points="40,150 120,148 200,149 280,147 390,146"/>
+              <polyline class="la draw" pathLength="100" points="40,150 120,146 200,128 280,84 390,38"/>
+              <circle class="a fadein" cx="390" cy="38" r="5"/>
+              <line class="g" x1="200" y1="20" x2="200" y2="160" stroke-dasharray="3 3"/>
+              <text x="206" y="20">tracking + remarketing live</text>
+              <text x="40" y="176">Before</text><text x="350" y="176">After</text>
+              <text class="strong" x="250" y="56">Demo requests</text><text x="250" y="140">Counterfactual</text>
+            </svg>
+            <figcaption>Illustrative. Demo requests relative to baseline.</figcaption>
+          </figure>
+          <div class="story">
+            <div class="beat" data-k="Stakes"><p>Sales depends on demand from paid campaigns, and those campaigns needed tracking and targeting that reflect what visitors actually did on the site.</p></div>
+            <div class="beat" data-k="Method"><p>Added custom Google Ads tracking links for campaign-level visibility and updated remarketing audiences based on page-visit behavior, with reporting in Matomo.</p></div>
+            <div class="beat" data-k="Insight"><p>Visitors who viewed a software page in the last 60 days converted better than other remarketing audiences.</p></div>
+            <div class="beat" data-k="Impact"><p>Demo requests nearly doubled and paid-search visits grew 59%. 6 to 7% of remarketed leads convert to sales.</p></div>
+          </div>
+        </article>
+
+        <article class="case reveal" data-cat="experimentation" style="--c:var(--orange)">
+          <div class="pills"><span class="pill p-exp">Experimentation</span></div>
+          <h3>The Experimentation Program</h3>
+          <div class="kpi"><b data-to="53" data-pre="+" data-suf="%">+53%</b><span>Google Ads CTR at steady cost per conversion</span></div>
+          <figure>
+            <svg viewBox="0 0 400 190" role="img" aria-label="Bar chart: winning email variant drove 85 percent more demo sign-ups than the losing variant">
+              <line class="g" x1="40" y1="150" x2="390" y2="150"/>
+              <rect class="b bar" x="90" y="88" width="90" height="62" rx="6"/>
+              <rect class="a bar" x="230" y="26" width="90" height="124" rx="6" style="--d:.15s"/>
+              <text x="108" y="168">Losing version</text><text x="244" y="168">Winning version</text>
+              <text class="strong fadein" x="244" y="18">+85% demo sign-ups</text>
+            </svg>
+            <figcaption>Email test result as reported. Bars drawn to the 85% difference.</figcaption>
+          </figure>
+          <div class="story">
+            <div class="beat" data-k="Stakes"><p>Ad and email decisions needed evidence in place of opinion, without raising cost per conversion.</p></div>
+            <div class="beat" data-k="Method"><p>Checked audience lists for balance, split them into two groups, ran each test 7 to 10 days, then made winning changes permanent. Tested ad headlines and images, email subject lines and button placement.</p></div>
+            <div class="beat" data-k="Insight"><p>Button changes had the biggest effect, about doubling clicks. Email subject lines and Google Ads images made little difference to email or ad clicks.</p></div>
+            <div class="beat" data-k="Impact"><p>Google Ads CTR rose 53% at steady cost per conversion. The winning email version drove 85% more demo sign-ups than the losing one.</p></div>
+          </div>
+        </article>
+
+        <article class="case reveal" data-cat="measurement acquisition" style="--c:var(--teal)">
+          <div class="pills"><span class="pill p-mea">Measurement</span><span class="pill p-acq">Acquisition</span></div>
+          <h3>Customer Journey Analytics</h3>
+          <div class="kpi"><b data-to="4" data-pre="" data-suf="">4</b><span>conversion actions tracked in validated goals and URL funnels</span></div>
+          <figure>
+            <svg viewBox="0 0 400 190" role="img" aria-label="Illustrative funnel from ad click to retained customer">
+              <text x="0" y="26">Ad or webinar click</text><rect class="a hbar" x="140" y="10" width="250" height="22" rx="5"/>
+              <text x="0" y="54">Site visit</text><rect class="a hbar" x="140" y="38" width="210" height="22" rx="5" opacity=".85" style="--d:.1s"/>
+              <text x="0" y="82">Form submission</text><rect class="a hbar" x="140" y="66" width="165" height="22" rx="5" opacity=".7" style="--d:.2s"/>
+              <text x="0" y="110">Qualified lead</text><rect class="a hbar" x="140" y="94" width="120" height="22" rx="5" opacity=".55" style="--d:.3s"/>
+              <text x="0" y="138">Customer</text><rect class="a hbar" x="140" y="122" width="80" height="22" rx="5" opacity=".42" style="--d:.4s"/>
+              <text x="0" y="166">Retained</text><rect class="a hbar" x="140" y="150" width="45" height="22" rx="5" opacity=".3" style="--d:.5s"/>
+            </svg>
+            <figcaption>Illustrative funnel. Stage widths are not actual rates.</figcaption>
+          </figure>
+          <div class="story">
+            <div class="beat" data-k="Stakes"><p>Leadership needed to see which paid leads became revenue, not only form fills, and where visitors dropped out along the way.</p></div>
+            <div class="beat" data-k="Method"><p>Built the Matomo foundation: validated conversion goals and URL-based funnels for 4 conversion actions, plus custom reports for acquisition, campaigns, software pages, contact forms, downloads and site search. Classified marketing- and sales-qualified leads in SQL, followed Google Ads leads through the CRM to retained customers, and forecast quarterly lead volume by landing-page form with seasonality, year-over-year growth and scenarios.</p></div>
+            <div class="beat" data-k="Insight"><p>Some high-traffic ad and social campaigns brought strong visits but weaker form conversion. The loss sat after the click, in audience targeting and landing-page paths.</p></div>
+            <div class="beat" data-k="Impact"><p>Reporting moved from visits to conversions, and the weakest campaigns became clear optimization targets.</p></div>
+          </div>
+        </article>
+
+        <article class="case reveal" data-cat="intelligence" style="--c:var(--purple)">
+          <div class="pills"><span class="pill p-int">Competitive intelligence</span></div>
+          <h3>The Competitive Benchmark</h3>
+          <div class="kpi"><b data-to="7" data-pre="" data-suf="">7</b><span>competing platforms assessed, up from a planned 3 to 4</span></div>
+          <figure>
+            <svg viewBox="0 0 400 190" role="img" aria-label="Illustrative SWOT layout used to assess each competitor against our products">
+              <g class="fadein" style="transition-delay:0s">
+              <rect x="10" y="10" width="185" height="78" rx="10" fill="color-mix(in srgb, var(--green) 16%, var(--surface))"/><rect x="205" y="10" width="185" height="78" rx="10" fill="color-mix(in srgb, var(--orange) 16%, var(--surface))"/>
+              <rect x="10" y="98" width="185" height="78" rx="10" fill="color-mix(in srgb, var(--blue) 16%, var(--surface))"/><rect x="205" y="98" width="185" height="78" rx="10" fill="color-mix(in srgb, var(--pink) 16%, var(--surface))"/>
+              </g>
+              <text class="strong" x="22" y="30">Strengths</text><text class="strong" x="217" y="30">Weaknesses</text>
+              <text class="strong" x="22" y="118">Opportunities</text><text class="strong" x="217" y="118">Threats</text>
+              <g fill="var(--line)"><rect x="22" y="40" width="150" height="5" rx="2"/><rect x="22" y="52" width="120" height="5" rx="2"/><rect x="22" y="64" width="135" height="5" rx="2"/><rect x="217" y="40" width="150" height="5" rx="2"/><rect x="217" y="52" width="120" height="5" rx="2"/><rect x="217" y="64" width="135" height="5" rx="2"/><rect x="22" y="128" width="150" height="5" rx="2"/><rect x="22" y="140" width="120" height="5" rx="2"/><rect x="22" y="152" width="135" height="5" rx="2"/><rect x="217" y="128" width="150" height="5" rx="2"/><rect x="217" y="140" width="120" height="5" rx="2"/><rect x="217" y="152" width="135" height="5" rx="2"/></g>
+            </svg>
+            <figcaption>Illustrative SWOT layout, not actual findings.</figcaption>
+          </figure>
+          <div class="story">
+            <div class="beat" data-k="Stakes"><p>Business Development and product teams needed an evidence-based view of where two main modeling products stand against the market.</p></div>
+            <div class="beat" data-k="Method"><p>Planned as a review of 3 to 4 products and delivered as a review of 7 competing platforms, using market research tools and business development input, with each competitor assessed in a SWOT framework. Now extended into regular monitoring of competitor news, events, webinars, product messaging and content changes, plus emerging AI-driven and open-source tools.</p></div>
+            <div class="beat" data-k="Insight"><p>The analysis mapped competitor strengths and weaknesses against where our products are stronger, and it surfaced a gap competitors were not addressing. The team started working on it. It also landed where senior leadership's own read already was, which validated the method.</p></div>
+            <div class="beat" data-k="Impact"><p>It sharpened product positioning and strategy discussions, helped product teams anticipate competitor moves, and now sits in the internal wiki as a reference.</p></div>
+          </div>
+        </article>
+
+        <article class="case wide reveal" data-cat="design measurement acquisition" style="--c:var(--pink)">
+          <div class="pills"><span class="pill p-des">Page design</span><span class="pill p-mea">Measurement</span><span class="pill p-acq">Acquisition</span></div>
+          <h3>Landing Pages, Built from the Data</h3>
+          <div class="kpi"><b data-to="160" data-pre="+" data-suf="%">+160%</b><span>pageviews on one redesigned software page, +137% on another</span></div>
+          <div class="figs">
+            <figure>
+              <div class="seg" role="tablist" aria-label="Page layout" data-tabs>
+                <button role="tab" id="lpt1" aria-controls="lp1" aria-selected="true">Before</button>
+                <button role="tab" id="lpt2" aria-controls="lp2" aria-selected="false" tabindex="-1">After</button>
+              </div>
+              <svg viewBox="0 0 400 190" role="img" aria-label="Illustrative wireframes: a text-heavy page before, and a layered page with buttons and a testimonial layer after">
+                <g id="lp1" role="tabpanel" aria-labelledby="lpt1">
+                  <rect class="panel" x="80" y="6" width="240" height="178" rx="10"/>
+                  <rect class="b" x="94" y="18" width="212" height="12" rx="3"/>
+                  <g fill="var(--line)"><rect x="94" y="42" width="200" height="5" rx="2"/><rect x="94" y="54" width="212" height="5" rx="2"/><rect x="94" y="66" width="185" height="5" rx="2"/><rect x="94" y="78" width="212" height="5" rx="2"/><rect x="94" y="90" width="198" height="5" rx="2"/><rect x="94" y="102" width="212" height="5" rx="2"/><rect x="94" y="114" width="170" height="5" rx="2"/><rect x="94" y="126" width="212" height="5" rx="2"/><rect x="94" y="138" width="196" height="5" rx="2"/><rect x="94" y="150" width="150" height="5" rx="2"/><rect x="94" y="162" width="205" height="5" rx="2"/></g>
+                </g>
+                <g id="lp2" role="tabpanel" aria-labelledby="lpt2" hidden>
+                  <rect class="panel" x="80" y="6" width="240" height="178" rx="10"/>
+                  <rect class="b" x="94" y="18" width="212" height="12" rx="3"/>
+                  <rect class="a" x="94" y="38" width="212" height="46" rx="8"/>
+                  <rect x="110" y="62" width="70" height="14" rx="7" fill="var(--on)"/>
+                  <rect class="b" x="94" y="92" width="64" height="40" rx="8"/><rect class="b" x="168" y="92" width="64" height="40" rx="8"/><rect class="b" x="242" y="92" width="64" height="40" rx="8"/>
+                  <rect x="94" y="140" width="212" height="36" rx="8" fill="var(--surface)" stroke="var(--c)" stroke-width="2"/>
+                  <circle cx="112" cy="158" r="8" fill="var(--c)" opacity=".4"/><rect x="128" y="150" width="90" height="5" rx="2" fill="var(--line)"/><rect x="128" y="161" width="70" height="5" rx="2" fill="var(--line)"/><rect class="a" x="254" y="150" width="42" height="16" rx="8"/>
+                </g>
+              </svg>
+              <figcaption>Illustrative wireframes, not the actual pages. Switch between before and after.</figcaption>
+            </figure>
+            <figure>
+              <svg viewBox="0 0 400 190" role="img" aria-label="Bar chart of relative gains after redesign: page A pageviews 160 percent, page A flyer views 155 percent, page B pageviews 137 percent">
+                <line class="g" x1="30" y1="150" x2="390" y2="150"/>
+                <rect class="a bar" x="60" y="30" width="70" height="120" rx="6"/>
+                <rect class="b bar" x="165" y="34" width="70" height="116" rx="6" style="--d:.12s"/>
+                <rect class="a bar" x="270" y="47" width="70" height="103" rx="6" style="--d:.24s"/>
+                <text class="strong fadein" x="76" y="22">+160%</text><text class="strong fadein" x="181" y="26">+155%</text><text class="strong fadein" x="286" y="39">+137%</text>
+                <text x="72" y="164">Page A</text><text x="64" y="176">pageviews</text>
+                <text x="177" y="164">Page A</text><text x="167" y="176">flyer views</text>
+                <text x="282" y="164">Page B</text><text x="274" y="176">pageviews</text>
+              </svg>
+              <figcaption>Change versus the prior comparison period, as reported. Bars drawn to scale.</figcaption>
+            </figure>
+          </div>
+          <div class="story">
+            <div class="beat" data-k="Stakes"><p>Two software and service pages were underperforming, and the pages that carry the product story needed to hold attention long enough to convert.</p></div>
+            <div class="beat" data-k="Method"><p>Measured clicks, views and conversions by page element in Matomo, then tested content, graphics and button placement. Built the redesigns in WordPress: layered layouts, testimonial layers with clickable buttons, consistent headers across all software and module pages, new landing pages, redirection pages, and course links inside modules. Turned a text-heavy page into a layered, visual one.</p></div>
+            <div class="beat" data-k="Insight"><p>Clickable buttons on the software pages mattered most. Conversions from those pages to the software evaluation form doubled or better.</p></div>
+            <div class="beat" data-k="Impact"><p>Pageviews rose 160% on one page and 137% on another, flyer views rose 155%, and the first page generated 8 to 10 qualified leads. The pattern is now the template for other underperforming pages. Form submissions on these pages roughly doubled.</p></div>
+          </div>
+        </article>
+
+        <article class="case wide split reveal" data-cat="automation measurement" style="--c:var(--green)">
+          <div class="pills"><span class="pill p-aut">Automation</span><span class="pill p-mea">Customer insight</span></div>
+          <h3>Events and Webinars: Feedback to Decisions</h3>
+          <div class="kpi"><b data-to="93" data-pre="~" data-suf="%">~93%</b><span>less manual workload in post-conference analysis</span></div>
+          <figure>
+            <svg viewBox="0 0 400 190" role="img" aria-label="Bar chart: manual post-conference analysis workload drops about 93 percent">
+              <line class="g" x1="40" y1="150" x2="390" y2="150"/>
+              <rect class="b bar" x="90" y="40" width="90" height="110" rx="6"/>
+              <rect class="a bar" x="230" y="143" width="90" height="7" rx="3" style="--d:.2s"/>
+              <text x="108" y="168">Manual review</text><text x="244" y="168">With the tool</text>
+              <text class="strong fadein" x="226" y="133">~93% less manual work</text>
+            </svg>
+            <figcaption>Manual workload, indexed to the earlier process. Drawn to the ~93% reduction.</figcaption>
+          </figure>
+          <div class="story">
+            <div class="beat" data-k="Stakes"><p>Each conference produced pages of free-text feedback, and each webinar needed a performance and feedback review, before anyone could decide what to repeat.</p></div>
+            <div class="beat" data-k="Method"><p>Built and iterated a Python tool with LLM methods that turns Business Development and scientist feedback into one structured report: top topics, common questions, competitor insights, preparedness feedback, recommendations and a scorecard. Built Tableau dashboards on webinar performance and shared post-webinar feedback with the team. Earlier, ran client surveys across 4 to 6 products, services projects and events, and fed responses into a Tableau dashboard.</p></div>
+            <div class="beat" data-k="Insight"><p>Feedback is most useful as patterns: the topics discussed most, the questions heard most often, competitor and client insights, and how prepared the team felt.</p></div>
+            <div class="beat" data-k="Impact"><p>About 93% less manual workload, more consistent post-conference analysis, and clearer takeaways that Business Development said made events easier to evaluate. Webinar dashboards track registration, attendance, engagement and location (registrants versus attendees), plus responses to live poll questions, and Marketing uses them.</p></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="tools">
+    <div class="wrap">
+      <div class="sec-head"><h2>Tools I've built</h2><span class="label">Made so teams can answer without me</span></div>
+      <div class="tools">
+        <div class="tool reveal" style="--c:var(--blue)"><span class="label">For Sales &amp; Business Development</span><h3>ROI Calculator Dashboard</h3><p>An interactive dashboard that compares simulation-based and traditional approaches on cost savings, efficiency and return on investment for client conversations. Business Development gave positive feedback.</p></div>
+        <div class="tool reveal" style="--c:var(--orange)"><span class="label">For Marketing</span><h3>Tracking Link Builder</h3><p>A plugin and an assistant that generate campaign links by placement (social, email, landing pages), so traffic and conversions report consistently by channel.</p></div>
+        <div class="tool reveal" style="--c:var(--pink)"><span class="label">For Marketing</span><h3>SEO Content Assistant</h3><p>An internal assistant that drafts focus keyphrases, meta descriptions and slugs for software and event pages.</p></div>
+        <div class="tool reveal" style="--c:var(--green)"><span class="label">For Marketing operations</span><h3>Lead Consolidation Tool</h3><p>A Python tool that cut quarterly lead consolidation from several hours to seconds and reduced duplicate form submissions.</p></div>
+        <div class="tool reveal" style="--c:var(--teal)"><span class="label">For creative and events teams</span><h3>Self-Serve Dashboards</h3><p>Looker Studio dashboards on Matomo data show banner performance, graphic downloads, event clicks and conversions. Tableau dashboards track webinar performance and feed post-webinar reviews.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="method" class="method">
+    <div class="wrap">
+      <div class="sec-head"><h2>Methodology</h2><span class="label">How I work on unclear problems. Step through it.</span></div>
+      <ol class="steps" role="tablist" aria-label="Methodology steps" data-tabs>
+        <li><button role="tab" id="mt1" aria-controls="mp1" aria-selected="true" style="--c:var(--blue)"><span class="n">1</span>Start with the decision</button></li>
+        <li><button role="tab" id="mt2" aria-controls="mp2" aria-selected="false" tabindex="-1" style="--c:var(--teal)"><span class="n">2</span>Instrument first</button></li>
+        <li><button role="tab" id="mt3" aria-controls="mp3" aria-selected="false" tabindex="-1" style="--c:var(--orange)"><span class="n">3</span>Test with discipline</button></li>
+        <li><button role="tab" id="mt4" aria-controls="mp4" aria-selected="false" tabindex="-1" style="--c:var(--purple)"><span class="n">4</span>Follow the lead to revenue</button></li>
+        <li><button role="tab" id="mt5" aria-controls="mp5" aria-selected="false" tabindex="-1" style="--c:var(--pink)"><span class="n">5</span>Act on the finding</button></li>
+        <li><button role="tab" id="mt6" aria-controls="mp6" aria-selected="false" tabindex="-1" style="--c:var(--blue)"><span class="n">6</span>Plan inside constraints</button></li>
+        <li><button role="tab" id="mt7" aria-controls="mp7" aria-selected="false" tabindex="-1" style="--c:var(--green)"><span class="n">7</span>Self-serve and AI</button></li>
+      </ol>
+      <div class="step-panel" role="tabpanel" id="mp1" aria-labelledby="mt1" style="--c:var(--blue)"><h3>Start with the decision</h3><p>Ambiguous requests usually hide a decision someone has to make. I ask what will change depending on the answer, then pick the measure that informs it.</p></div>
+      <div class="step-panel" role="tabpanel" id="mp2" aria-labelledby="mt2" style="--c:var(--teal)" hidden><h3>Instrument before analyzing</h3><p>If the data cannot answer the question yet, fix collection first.</p><p class="proof">Proof: tracking-link tooling; validated Matomo goals and funnels for 4 conversion actions.</p></div>
+      <div class="step-panel" role="tabpanel" id="mp3" aria-labelledby="mt3" style="--c:var(--orange)" hidden><h3>Test with discipline</h3><p>Check balance, split cleanly, run long enough, then make the winner permanent.</p><p class="proof">Proof: 7 to 10 day tests on ads and email; 85% sign-up difference.</p></div>
+      <div class="step-panel" role="tabpanel" id="mp4" aria-labelledby="mt4" style="--c:var(--purple)" hidden><h3>Follow the lead to revenue</h3><p>Form fills are an early signal. What I track is which leads become customers and stay.</p><p class="proof">Proof: Google Ads leads tracked through the CRM to retained customers.</p></div>
+      <div class="step-panel" role="tabpanel" id="mp5" aria-labelledby="mt5" style="--c:var(--pink)" hidden><h3>Act on the finding</h3><p>When the data points at a page, I help fix the page. Analysis that stops at a slide rarely changes a number.</p><p class="proof">Proof: layered landing-page redesigns; +160% and +137% pageviews.</p></div>
+      <div class="step-panel" role="tabpanel" id="mp6" aria-labelledby="mt6" style="--c:var(--blue)" hidden><h3>Plan inside the constraints</h3><p>Advertising in the medical and scientific space faces regional restrictions and demands accuracy. I draft campaigns about three weeks ahead and collect input from scientists and Business Development before launch.</p><p class="proof">Proof: pre-launch review cycle for headlines, descriptions and keywords.</p></div>
+      <div class="step-panel" role="tabpanel" id="mp7" aria-labelledby="mt7" style="--c:var(--green)" hidden><h3>Make answers self-serve and use AI to cut repetitive work</h3><p>A finding that needs me in the room does not scale. I build tools teams can use alone, with AI where it saves repetitive work, then verify the output.</p><p class="proof">Proof: ROI calculator; creative-team dashboards; survey summarizer, ~93% less manual work.</p></div>
+      <div class="creds">
+        <div class="cred"><b>MS Business Analytics</b><span>Saint Mary's College of California</span></div>
+        <div class="cred"><b>MBA</b><span>Delhi School of Economics</span></div>
+        <div class="cred"><b>AI Foundations</b><span>Plus Agents and Workflows trainings</span></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Diwas Sapkota · San Francisco Bay Area. Employer, product and page names are anonymized, and results are shown as relative change to respect confidentiality.</p>
+    <a href="https://linkedin.com/in/diwas-sapkota" target="_blank" rel="noopener">linkedin.com/in/diwas-sapkota</a>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var root = document.documentElement;
+  root.classList.add('js');
+  var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* generic tab behavior: tablist[data-tabs] with role=tab buttons controlling panels by id */
+  function wireTabs(list, tabs, getPanel) {
+    function sel(t) {
+      tabs.forEach(function (x) {
+        var on = x === t;
+        x.setAttribute('aria-selected', on ? 'true' : 'false');
+        x.tabIndex = on ? 0 : -1;
+        var p = getPanel(x);
+        if (p) p.toggleAttribute('hidden', !on);
+      });
+    }
+    tabs.forEach(function (t, i) {
+      t.addEventListener('click', function () { sel(t); });
+      t.addEventListener('keydown', function (e) {
+        var d = (e.key === 'ArrowRight' || e.key === 'ArrowDown') ? 1 : (e.key === 'ArrowLeft' || e.key === 'ArrowUp') ? -1 : 0;
+        if (!d) return;
+        e.preventDefault();
+        var n = tabs[(i + d + tabs.length) % tabs.length];
+        n.focus(); sel(n);
+      });
+    });
+  }
+  document.querySelectorAll('[data-tabs]').forEach(function (list) {
+    var tabs = [].slice.call(list.querySelectorAll('[role=tab]'));
+    wireTabs(list, tabs, function (x) { return document.getElementById(x.getAttribute('aria-controls')); });
+  });
+
+  /* case-study story tabs, built from .beat blocks (all blocks show if script is off) */
+  document.querySelectorAll('.story').forEach(function (story, si) {
+    var beats = [].slice.call(story.querySelectorAll('.beat'));
+    var bar = document.createElement('div');
+    bar.className = 'tabbar'; bar.setAttribute('role', 'tablist'); bar.setAttribute('aria-label', 'Case study story');
+    var tabs = beats.map(function (b, i) {
+      var btn = document.createElement('button');
+      btn.type = 'button'; btn.setAttribute('role', 'tab');
+      btn.id = 'st' + si + '-' + i; b.id = 'sb' + si + '-' + i;
+      btn.setAttribute('aria-controls', b.id);
+      btn.textContent = b.getAttribute('data-k');
+      b.setAttribute('role', 'tabpanel'); b.setAttribute('aria-labelledby', btn.id);
+      bar.appendChild(btn);
+      return btn;
+    });
+    story.insertBefore(bar, story.firstChild);
+    var wrap = document.createElement('div'); wrap.className = 'beat-wrap';
+    beats.forEach(function (b) { wrap.appendChild(b); });
+    story.appendChild(wrap);
+    wireTabs(bar, tabs, function (x) { return document.getElementById(x.getAttribute('aria-controls')); });
+    tabs[0].click();
+  });
+
+  /* case filter */
+  var chips = document.querySelectorAll('.chip');
+  var cases = document.querySelectorAll('.case');
+  chips.forEach(function (c) {
+    c.addEventListener('click', function () {
+      var f = c.getAttribute('data-f');
+      chips.forEach(function (x) { x.setAttribute('aria-pressed', x === c ? 'true' : 'false'); });
+      cases.forEach(function (k) {
+        k.hidden = !(f === 'all' || (' ' + k.getAttribute('data-cat') + ' ').indexOf(' ' + f + ' ') > -1);
+      });
+    });
+  });
+
+  /* count-up */
+  function countUp(el) {
+    var to = parseFloat(el.getAttribute('data-to')), pre = el.getAttribute('data-pre') || '', suf = el.getAttribute('data-suf') || '';
+    if (reduce) { el.textContent = pre + to + suf; return; }
+    var t0 = null, dur = 1300;
+    function step(ts) {
+      if (!t0) t0 = ts;
+      var p = Math.min(1, (ts - t0) / dur), e = 1 - Math.pow(1 - p, 3);
+      el.textContent = pre + Math.round(to * e) + suf;
+      if (p < 1) requestAnimationFrame(step);
+    }
+    requestAnimationFrame(step);
+  }
+
+  /* scroll reveal */
+  var items = document.querySelectorAll('.reveal');
+  function show(el) {
+    el.classList.add('in');
+    el.querySelectorAll('[data-to]').forEach(countUp);
+    if (el.hasAttribute('data-to')) countUp(el);
+  }
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) { if (en.isIntersecting) { show(en.target); io.unobserve(en.target); } });
+    }, { threshold: 0.12 });
+    items.forEach(function (el) { io.observe(el); });
+  } else { items.forEach(show); }
+
+})();
+</script>
+
+</body>
+</html>
